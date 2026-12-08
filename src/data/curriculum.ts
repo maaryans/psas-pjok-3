@@ -6,6 +6,10 @@ import {
   SubbabTP,
   UnitMaterial,
 } from '../types/mpi';
+import bab1Img from '../assets/images/bab1_lokomotor_lari_1796718909047.jpg';
+import bab2Img from '../assets/images/bab2_nonlokomotor_ayun_1796718910681.jpg';
+import bab3Img from '../assets/images/bab3_manipulatif_bola_1796718909644.jpg';
+import bab4Img from '../assets/images/bab4_senam_keseimbangan_1796718909498.jpg';
 
 export const SCHOOL_IDENTITY = {
   subject: 'Pendidikan Jasmani, Olahraga, dan Kesehatan',
@@ -87,7 +91,7 @@ export const BABS: BabInfo[] = [
       'Setelah mempelajari materi berikut diharapkan peserta didik mampu: 1. Memahami berbagai aktivitas gerak dasar lokomotor. 2. Menjelaskan cara melakukan berbagai aktivitas gerak dasar lokomotor. 3. Mempraktikkan berbagai aktivitas gerak dasar lokomotor.',
     cpElements: FASE_B_ELEMENTS,
     profilPelajarPancasila: PROFIL_PANCASILA,
-    imageUrl: '/src/assets/images/bab1_lokomotor_lari_1796718909047.jpg',
+    imageUrl: bab1Img,
     accentColor: 'sky',
     sourcePages: 'Hal. 1–2, 12–15, 32–33, 61–62',
     missingPages: 'Hal. 3–11 (uraian materi inti belum terlampir)',
@@ -100,7 +104,7 @@ export const BABS: BabInfo[] = [
       'Setelah mempelajari materi berikut diharapkan peserta didik mampu: 1. Memahami berbagai aktivitas gerak dasar nonlokomotor. 2. Menjelaskan cara melakukan berbagai gerak dasar nonlokomotor. 3. Mempraktikkan berbagai aktivitas gerak dasar nonlokomotor.',
     cpElements: FASE_B_ELEMENTS,
     profilPelajarPancasila: PROFIL_PANCASILA,
-    imageUrl: '/src/assets/images/bab2_nonlokomotor_ayun_1796718910681.jpg',
+    imageUrl: bab2Img,
     accentColor: 'emerald',
     sourcePages: 'Hal. 1, 16, 28–35, 61–63',
     missingPages: 'Hal. 17–27 (uraian materi inti belum terlampir)',
@@ -113,7 +117,7 @@ export const BABS: BabInfo[] = [
       'Setelah mempelajari materi berikut diharapkan peserta didik mampu: 1. Memahami berbagai aktivitas gerak dasar manipulatif. 2. Menjelaskan cara melakukan aktivitas gerak dasar manipulatif. 3. Mempraktikkan berbagai aktivitas gerak dasar manipulatif.',
     cpElements: FASE_B_ELEMENTS,
     profilPelajarPancasila: PROFIL_PANCASILA,
-    imageUrl: '/src/assets/images/bab3_manipulatif_bola_1796718909644.jpg',
+    imageUrl: bab3Img,
     accentColor: 'amber',
     sourcePages: 'Hal. 1, 36, 47–49, 61–63',
     missingPages: 'Hal. 37–46 (uraian materi inti belum terlampir)',
@@ -126,7 +130,7 @@ export const BABS: BabInfo[] = [
       'Setelah mempelajari materi berikut diharapkan peserta didik mampu: 1. Memahami berbagai aktivitas gerak dasar senam lantai. 2. Menjelaskan cara melakukan berbagai gerak dominan senam. 3. Mempraktikkan berbagai aktivitas gerak dasar senam lantai.',
     cpElements: FASE_B_ELEMENTS,
     profilPelajarPancasila: PROFIL_PANCASILA,
-    imageUrl: '/src/assets/images/bab4_senam_keseimbangan_1796718909498.jpg',
+    imageUrl: bab4Img,
     accentColor: 'indigo',
     sourcePages: 'Hal. 1, 50, 57–63',
     missingPages: 'Hal. 51–56 (uraian materi inti belum terlampir)',

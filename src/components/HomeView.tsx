@@ -13,6 +13,7 @@ import {
 import { BABS, SCHOOL_IDENTITY, SUBBABS } from '../data/curriculum';
 import { AppTab, StudentProgress } from '../types/mpi';
 import { SchoolLogoPlaceholder } from './SchoolLogoPlaceholder';
+import heroImg from '../assets/images/hero_pjok_sd3_1796718908775.jpg';
 
 interface HomeViewProps {
   progress: StudentProgress;
@@ -86,7 +87,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ progress, onNavigate }) => {
 
           <div className="relative min-h-[260px] bg-slate-100 lg:col-span-5 dark:bg-slate-800">
             <img
-              src="/src/assets/images/hero_pjok_sd3_1796718908775.jpg"
+              src={heroImg}
               alt="Siswa kelas 3 SD Negeri Pagebarang 01 berolahraga lari, melompat, melempar bola, dan berlatih keseimbangan"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
