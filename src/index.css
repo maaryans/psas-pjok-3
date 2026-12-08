@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Outfit", system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 3px solid #0284c7;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #38bdf8;
+  }
+}
+
+/* Accessibility text size scaling */
+html.a11y-text-lg {
+  font-size: 17.5px;
+}
+
+html.a11y-text-xl {
+  font-size: 19px;
+}
+
+/* Accessibility high-contrast & comfortable reading mode */
+html.a11y-high-contrast body {
+  letter-spacing: 0.015em;
+  line-height: 1.7;
+}
+
+html.a11y-high-contrast .a11y-card {
+  border-width: 2px !important;
+  border-color: #0f172a !important;
+}
+
+html.dark.a11y-high-contrast .a11y-card {
+  border-color: #f8fafc !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
